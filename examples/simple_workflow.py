@@ -46,7 +46,7 @@ def save_results(validate_data):
 def main():
     """Create and execute an example workflow."""
     # Create workflow
-    workflow = Workflow("data_processing_pipeline")
+    workflow = Workflow("xxx")
     
     # Add tasks
     workflow.add_task(fetch_data)
